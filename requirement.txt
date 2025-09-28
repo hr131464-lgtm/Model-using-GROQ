@@ -1,0 +1,10 @@
+langchain
+python-dotenv
+ipykernel
+openai
+langchain_groq
+langchain_core
+fastapi
+api
+uvicorn 
+langserve
